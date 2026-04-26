@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "TabPause",
+  "version": "1.0",
+  "description": "Auto-pause YouTube when switching away and auto-resume when returning.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://youtube.com/*"
+  ]
+}
