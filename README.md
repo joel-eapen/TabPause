@@ -1,4 +1,4 @@
-# TabPause
+# TabPause(This is a Vibe Coded Project)
 
 TabPause is a Manifest V3 Google Chrome extension designed to automatically pause YouTube videos the moment you switch away to another tab or application, and instantly resume playback when you return.
 
